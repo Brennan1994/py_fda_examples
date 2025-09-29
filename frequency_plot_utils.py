@@ -10,9 +10,9 @@ PLOT_XTICKS = [0.9999, 0.999, 0.99, 0.5, 0.25, 0.1, 0.05, 0.02, 0.01, 0.002, 0.0
 PLOT_XTICKLABELS = ['99.99%','99.9%','99%', '50%', '25%', '10%', '5%', '2%', '1%', '0.2%', '0.01%']
 PLOT_XLABEL = 'Probability'
 PLOT_YLABEL = 'Flow (cfs)'
-PLOT_XLIM = (0.0001, 0.999)
+PLOT_XLIM = (0.0001, 0.99999)
 PLOT_YSCALE = 'log'
-PLOT_YLIM = (500, 100000)
+PLOT_YLIM = (500, 120000)
 PLOT_GRID = dict(which='both', axis='both', linestyle='--')
 
 def set_flow_freq_plot(ax):
@@ -22,11 +22,11 @@ def set_flow_freq_plot(ax):
     ax.set_xticklabels(['99.99%','99.9%','99%', '50%', '25%', '10%', '5%', '2%', '1%', '0.2%', '0.01%'])
     ax.set_xlabel('Probability')
     ax.set_ylabel('Flow (cfs)')
-    ax.set_xlim(0.0001, 0.999)
+    ax.set_xlim(PLOT_XLIM)
     ax.set_yscale("log")
     ax.yaxis.set_major_formatter(ScalarFormatter())
     
-    ax.set_ylim(500, 100000)
+    ax.set_ylim(PLOT_YLIM)
     ax.grid(True, which='both', axis='both', linestyle='--')
     ax.legend()
     return ax
