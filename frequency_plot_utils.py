@@ -23,7 +23,9 @@ def set_flow_freq_plot(ax):
     ax.set_xlabel('Probability')
     ax.set_ylabel('Flow (cfs)')
     ax.set_xlim(0.0001, 0.999)
+    ax.set_yscale("log")
     ax.yaxis.set_major_formatter(ScalarFormatter())
+    
     ax.set_ylim(500, 100000)
     ax.grid(True, which='both', axis='both', linestyle='--')
     ax.legend()
