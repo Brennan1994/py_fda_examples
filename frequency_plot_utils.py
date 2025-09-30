@@ -25,10 +25,8 @@ def set_flow_freq_plot(ax):
     ax.set_xlim(PLOT_XLIM)
     ax.set_yscale("log")
     ax.yaxis.set_major_formatter(ScalarFormatter())
-    
     ax.set_ylim(PLOT_YLIM)
     ax.grid(True, which='both', axis='both', linestyle='--')
-    ax.legend()
     return ax
 
 def build_pearson3(mean, stddev, skew):
